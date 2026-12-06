@@ -102,3 +102,4 @@ python python/lot_sizing_pulp.py
 ## Licence
 
 MIT for the team's models and scripts (see `LICENSE`).
+
